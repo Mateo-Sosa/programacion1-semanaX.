@@ -10,7 +10,7 @@ promedio = sum(tupla_notas) / len(tupla_notas)
 print("Tupla de notas:", tupla_notas)
 print("Promedio de notas:", promedio)
 
-col =('rojo','verde', 'amarillo')
+col =('rojo','verde','amarillo')
 c1, c2, c3 = col
 
 print("Tupla completa",col)

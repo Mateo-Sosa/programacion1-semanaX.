@@ -4,8 +4,8 @@ print("Ingrese los valores para la matriz 2x2:")
 
 for i in range(2): 
     fila = []
-    for j in range(2): 
-        num = int(input(f"Ingrese el numero en posicion [{i}][{j}]: "))
+    for x in range(2): 
+        num = int(input(f"Ingrese el numero en posicion [{i}][{x}]: "))
         fila.append(num)
     matriz_2x2.append(fila)
 
